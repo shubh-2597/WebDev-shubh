@@ -1,0 +1,126 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.box{
+    width: 100%;
+    border: 2px solid black;
+}
+
+#heading{
+   
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 55px;
+     background:#283593;
+    color: rgb(219, 180, 23);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#menu{
+    
+    background:rgb(241, 241, 45);
+    display: flex;
+     align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+
+}
+
+#menu a{
+    text-decoration:none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px ;
+    transition: 0.6s;
+}
+
+#menu a:hover{
+      background-color: rgba(56,49,178,0.85);
+    color: white;
+    border-radius: 5px;
+}
+#content{
+    height: 450px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+h2{
+    text-align: center;
+    color: rgb(219, 180, 23);
+    font-size: 30px;
+}
+
+#sidecontent{
+     background-color: #de4a4a;
+    width: 30%;
+    border: 2px dashed black;
+    padding: 20px;   
+}
+#sidecontent img{
+    width: 150px;
+   
+    object-fit: cover;
+    border-radius: 50%;
+    justify-content: center;
+}
+#maincontent{
+    width: 70%;;
+    background-color: #8f2c2c;
+    padding: 20px;
+    
+    
+}
+p{
+    font-size: 18px;
+}
+
+li{
+    line-height: 1.8;
+    font-size: 18px;
+     margin-bottom:10px;
+}
+
+ul{
+    padding-left:25px;
+    margin-top:15px;
+}
+
+h3{
+    margin-top:25px;
+    margin-bottom:10px;
+    font-size:28px;
+    color:gold;
+}
+#footer{
+    
+    background-color: #540681;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#footer a{
+    text-decoration:none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px ;
+    transition: 0.8s;
+}
+#footer a:hover{
+background-color: rgba(56,49,178,0.85);
+    color: white;
+    border-radius: 5px;
+}

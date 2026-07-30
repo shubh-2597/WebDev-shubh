@@ -1,0 +1,22 @@
+
+#tag{width: 200px;
+    height: 200px;
+    background: yellow;
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    border: 5px black solid;
+    opacity: 0.5;
+    
+}
+
+#text{
+    width: 200px;
+    height: 200px;
+    background: green;
+    display: inline-block;
+    position: relative ;
+    top: 50px;
+    right: 60px;
+    
+}

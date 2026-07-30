@@ -1,0 +1,39 @@
+*  {
+    margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+html,body {
+    height: 100%;
+}
+.div{
+    background-color: blanchedalmond;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+
+    .first {
+        position: relative;
+       top: 10%;
+       z-index: 1;
+        height: 50%;
+        width: 50%;
+        flex-shrink: 0;
+        border: 2px dashed white;
+        background-color: blueviolet;
+         
+    }
+    .second {
+        position: relative;
+        
+        height: 50%;
+        width: 50%;
+        flex-shrink: 0;
+        border: 2px dashed white;
+        background-color: rgb(38, 6, 69);
+}
+}
